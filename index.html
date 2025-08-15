@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="index.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+</head>
+
+<body>
+  <div class="container">
+    <section id="header">
+      <div class="header-top">
+        <div class="nav-menu">
+          <ul class="sidemenu" id="sidemenu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skill">Skills</a></li>
+            <li><a href="#portfolio">Projects</a></li>
+            <li class="fa-solid fa-xmark" onClick="closeMenu()"></li>
+          </ul>
+          <li class="fa-solid fa-bars" onClick="openMenu()"></li>
+        </div>
+      </div>
+      <div class="header-bottom">
+        <div class="bottom-left" style="text-align: center;">
+          <h1 class="name">Hi, <span>I'm Yasmen</span></h1>
+          <h3 class="profession">Front-End React Developer</h3>
+          <p class="short-desc">
+            I build high-performance, responsive web applications with Reactjs
+          </p>
+          <a href="https://wa.me/qr/SBMRUBZLLZSLK1" class="btn-cv">Hire Me</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="about-right">
+        <div class="section-title">
+          <h2 class="sub-title">About Me</h2>
+        </div>
+        <p class="desc">
+          About Me
+          I’m a Front-End Developer specializing in React.js, passionate about creating scalable, responsive, and
+          high-performance web applications. My journey began with a solid foundation in HTML, CSS, and JavaScript, and
+          grew to mastery in modern technologies like React.js, Next.js, Tailwind CSS, and TypeScript.
+
+          I’ve worked on diverse real-world projects, collaborating with teams to build complex UI components, optimize
+          performance, and integrate APIs seamlessly. As a Front-End Instructor at a programming academy, I’ve also
+          shared my knowledge, mentoring students to grow in this field.
+
+          To sharpen my expertise, I completed a 3-month NTI training and am currently enrolled in a 4-month ITI
+          program, expanding my skills in UI/UX principles, unit testing, React Native, Flutter, databases, operating
+          systems, and networking.
+
+          I’m open to both full-time roles and freelance projects, bringing a dedicated, detail-oriented, and innovative
+          approach to every task. Whether it’s working with a company to deliver large-scale solutions or helping
+          individuals build their dream websites, I’m ready to bring ideas to life with clean, modern, and user-focused
+          designs.
+        </p>
+    </section>
+
+    <section id="skill">
+      <div class="section-title">
+        <h2 class="sub-title">Skills & Technologies</h2>
+      </div>
+      <div class="skills">
+        <div>
+          <i class="fa-brands fa-battle-net"></i>
+          <h2> HTML & CSS (95%)</h2>
+          <p>
+            Strong expertise in building structured, accessible, and responsive layouts using modern techniques like
+            Flexbox & Grid.
+          </p>
+        </div>
+
+        <div>
+          <i class="fa-brands fa-battle-net"></i>
+          <h2>Bootstrap & Tailwind CSS (90%) </h2>
+          <p>
+            Proficient in creating fast, responsive designs with utility-first styling and reusable components.
+          </p>
+        </div>
+
+        <div>
+          <i class="fa-brands fa-battle-net"></i>
+          <h2>JavaScript (ES6+) & jQuery (90%) </h2>
+          <p>
+            Deep understanding of modern JavaScript concepts, DOM manipulation, async programming, and enhancing UI
+            interactions with jQuery.
+          </p>
+        </div>
+
+        <div>
+          <i class="fa-brands fa-battle-net"></i>
+          <h2>React.js (95%) </h2>
+          <p>
+            Expertise in building dynamic, component-based UIs with state management and hooks.
+          </p>
+        </div>
+        <div>
+          <i class="fa-brands fa-battle-net"></i>
+          <h2>Redux & Context API (85%) </h2>
+          <p>
+            Managing complex state efficiently using Redux Toolkit and Context API.
+          </p>
+        </div>
+        <div>
+          <i class="fa-brands fa-battle-net"></i>
+          <h2>Next.js (75%)</h2>
+          <p>
+            Skilled in server-side rendering (SSR), static site generation (SSG), and API routes for performance
+            optimization.
+          </p>
+        </div>
+
+      </div>
+    </section>
+    <section id="portfolio">
+      <div class="section-title">
+        <h2 class="sub-title">Projects</h2>
+      </div>
+      <div class="project-list">
+        <div class="project">
+          <img src="IMG\Screenshot (5035).png" alt="learning platform" />
+          <div class="layer">
+            <h2>EDUFREE-site</h2>
+            <p>
+              A learning platform built with React.js & Redux Thunk, featuring:
+              API Fetching with Redux Thunk Login & Registration Forms Protected Account Page Add Blog
+              Form (with image upload) A seamless and secure educational experience!
+            </p>
+            <a href="https://edufree-site.netlify.app/"><i class="fa fa-external-link"></i></a>
+          </div>
+        </div>
+
+        <div class="project">
+          <img src="IMG/Screenshot (5033).png" alt="e-commerce" style="opacity:0.7" />
+          <div class="layer">
+            <h2>Elecxo</h2>
+            <p>
+              A dynamic e-commerce site built with React.js, featuring a custom JSON Server API,
+              Axios & React Query for data fetching, Redux for cart and favorites management,
+              product details with dynamic IDs, and a fully responsive design.
+            </p>
+            <a href="https://elecxo-site.netlify.app/"><i class="fa fa-external-link"></i></a>
+          </div>
+        </div>
+
+        <div class="project">
+          <img src="IMG/Screenshot (3978).png" alt="medical site" />
+          <div class="layer">
+            <h2>Health Care</h2>
+            <p>
+              A medical and health services website providing a clean, informative, and professional interface. Designed
+              to showcase services, contact information, and healthcare details.
+            </p>
+            <a href="https://yasmen310.github.io/MedicalSite/index.html"><i class="fa fa-external-link"></i></a>
+          </div>
+        </div>
+        <div class="project">
+          <img src="IMG/Screenshot (3986).png" alt="programming" />
+          <div class="layer">
+            <h2>Programming-Site</h2>
+            <p>
+              A tech-focused website for programming and coding enthusiasts. Includes resource sections, tutorials, and
+              interactive content to help developers learn and grow.
+            </p>
+            <a href="https://yasmen310.github.io/ProgrammingSite/landing.html"><i class="fa fa-external-link"></i></a>
+          </div>
+        </div>
+      </div>
+      <footer style="margin-top: 30px;line-height:1.5">
+        <p>If you’d like to explore some of my real-world projects in action, <br/>
+          I’ve prepared private demo videos
+          showcasing my work. You can view them here:
+          <br/> <a
+            href="https://drive.google.com/drive/folders/1cpP6DLrpZtUWo3xN7R2QFPvYsz46EGpQ" style="color: blue;">View Demo Videos</a></p>
+      </footer>
+    </section>
+
+  </div>
+  <script src="index.js"></script>
+</body>
+
+</html>
